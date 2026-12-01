@@ -1,4 +1,4 @@
-# diffsinger-singer-cli
+﻿# diffsinger-singer-cli
 
 CLI + MCP server for singing with **DiffSinger** voicebanks.
 
@@ -46,4 +46,3 @@ singer serve-mcp
 - Vocal separation uses Demucs only when installed.
 - Voicebank files are not included in this repository.
 - Supported languages depend on the selected voicebank.
-PY

@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
@@ -16,4 +16,3 @@ output*/
 smoke*/
 .pytest_cache/
 .mypy_cache/
-PY

@@ -1,4 +1,4 @@
-name: tests
+﻿name: tests
 
 on:
   push:
@@ -19,4 +19,3 @@ jobs:
       - run: pip install -e .
       - run: pip install pytest
       - run: pytest -q
-PY
